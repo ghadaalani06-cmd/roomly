@@ -65,7 +65,7 @@ Write a concise, warm, practical response with these sections:
 
 Use AED when discussing the budget. Keep the advice specific to what is visible, and avoid suggesting structural changes.`
             },
-            { type: "input_image", image_url: dataUrl }
+            { type: "input_image", image_url: dataUrl, detail: "auto" }
           ]
         }
       ]
